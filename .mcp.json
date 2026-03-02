@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "conway": {
+      "command": "npx",
+      "args": ["-y", "conway-terminal"]
+    }
+  }
+}
